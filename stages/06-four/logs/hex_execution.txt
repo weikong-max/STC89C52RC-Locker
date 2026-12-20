@@ -1,0 +1,88 @@
+PASS Intel HEX checksum/overlap/EOF/vectors, 2978 bytes
+LCD [Welcome to use! ] [STORE or TAKE   ]
+LCD [Welcome to use! ] [STORE or TAKE   ]
+LCD [No lockers used ] [Press STORE  1/3]
+LCD [No lockers used ] [Press STORE  2/3]
+LCD [Keys locked     ] [Wait 180 s      ]
+LCD [Keys locked     ] [Wait 091 s      ]
+LCD [Keys locked     ] [Wait 001 s      ]
+LCD [Welcome to use! ] [STORE or TAKE   ]
+PASS empty TAKE lockout + held key: 179.999720 s between LCD redraws at 921600 machine cycles/s
+LCD [Keys locked     ] [Wait 180 s      ]
+LCD [Keys locked     ] [Wait 091 s      ]
+LCD [Keys locked     ] [Wait 001 s      ]
+LCD [Welcome to use! ] [STORE or TAKE   ]
+PASS store rounds lockout + held key: 179.999678 s between LCD redraws at 921600 machine cycles/s
+LCD [Locker 1 stored ] [Press TAKE      ]
+LCD [Keys locked     ] [Wait 180 s      ]
+LCD [Keys locked     ] [Wait 091 s      ]
+LCD [Keys locked     ] [Wait 001 s      ]
+LCD [Welcome to use! ] [STORE or TAKE   ]
+PASS PIN lockout + held key: 179.999704 s between LCD redraws at 921600 machine cycles/s
+LCD [Locker 2 stored ] [Press TAKE      ]
+LCD [Locker 3 stored ] [Press TAKE      ]
+LCD [Locker 4 stored ] [Press TAKE      ]
+LCD [All lockers full] [Press TAKE      ]
+LCD [All lockers full] [Press TAKE      ]
+LCD [All lockers full] [Press TAKE      ]
+LCD [Locker 1 PIN    ] [____ + OK       ]
+LCD [Incorrect PIN   ] [Retry 1      1/3]
+LCD [Locker 1 PIN    ] [**** + OK       ]
+LCD [Locker 1 taken  ] [Press STORE     ]
+LCD [Welcome to use! ] [STORE or TAKE   ]
+LCD [Locker 1 stored ] [Press TAKE      ]
+LCD [All lockers full] [Press TAKE      ]
+PASS P2 keys 0..9/STORE/TAKE/OK/disabled, 8-bit LCD, AT24 page writes and reboot, LED edges, full and reuse
+LCD [Keys locked     ] [Wait 180 s      ]
+LCD [Keys locked     ] [Wait 091 s      ]
+LCD [Keys locked     ] [Wait 001 s      ]
+LCD [All lockers full] [Press TAKE      ]
+PASS locker number lockout + held key: 179.999704 s between LCD redraws at 921600 machine cycles/s
+LCD [Locker 4 taken  ] [Press STORE     ]
+PASS release 4 only, all 248 other bytes unchanged, 5 flashes then off
+LCD [Locker 2 taken  ] [Press STORE     ]
+PASS release 2 only, all 248 other bytes unchanged, 5 flashes then off
+LCD [Welcome to use! ] [STORE or TAKE   ]
+LCD [Invalid locker  ] [Enter 1-4    1/3]
+LCD [Incorrect PIN   ] [Retry 3      1/3]
+LCD [Locker 3 taken  ] [Press STORE     ]
+LCD [Locker 2 stored ] [Press TAKE      ]
+LCD [Locker 3 stored ] [Press TAKE      ]
+LCD [Locker 2 taken  ] [Press STORE     ]
+PASS release 2 only, all 248 other bytes unchanged, 5 flashes then off
+LCD [Locker 3 taken  ] [Press STORE     ]
+PASS release 3 only, all 248 other bytes unchanged, 5 flashes then off
+LCD [Locker 1 taken  ] [Press STORE     ]
+PASS release 1 only, all 248 other bytes unchanged, 5 flashes then off
+LCD [Welcome to use! ] [STORE or TAKE   ]
+LCD [No lockers used ] [Press STORE  1/3]
+PASS low-number priority, reboot restores mixed occupancy, no writes outside C0..DF
+LCD [Locker 1 stored ] [Press TAKE      ]
+LCD [Welcome to use! ] [STORE or TAKE   ]
+LCD [Incorrect PIN   ] [Retry 1      1/3]
+LCD [Locker 1 taken  ] [Press STORE     ]
+PASS reboot immediately after stored message, wrong PIN rejected, 0123 accepted
+LCD [Locker 1 taken  ] [Press STORE     ]
+PASS fast store/take during feedback, ten distinct LED0 pulses
+LCD [Locker 1 stored ] [Press TAKE      ]
+LCD [Locker 2 stored ] [Press TAKE      ]
+LCD [Locker 3 stored ] [Press TAKE      ]
+LCD [Locker 4 stored ] [Press TAKE      ]
+LCD [Locker 4 taken  ] [Press STORE     ]
+PASS release 4 only, all 248 other bytes unchanged, 5 flashes then off
+LCD [Locker 2 taken  ] [Press STORE     ]
+PASS release 2 only, all 248 other bytes unchanged, 5 flashes then off
+LCD [Locker 2 stored ] [Press TAKE      ]
+LCD [Incorrect PIN   ] [Retry 2      1/3]
+LCD [Locker 2 taken  ] [Press STORE     ]
+LCD [Locker 3 taken  ] [Press STORE     ]
+PASS release 3 only, all 248 other bytes unchanged, 5 flashes then off
+LCD [Locker 1 taken  ] [Press STORE     ]
+PASS release 1 only, all 248 other bytes unchanged, 5 flashes then off
+PASS four known PINs; after releasing #4 and #2, #2 reused and old PIN rejected
+LCD [EEPROM error    ] [Check AT24C02   ]
+LCD [EEPROM error    ] [Check AT24C02   ]
+LCD [EEPROM error    ] [Check AT24C02   ]
+LCD [EEPROM error    ] [Check AT24C02   ]
+PASS I2C NACK, ignored write, corrupt CRC, without auto-formatting
+PASS emu8051, peak SP 0x4F. No hardware connected.
