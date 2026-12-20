@@ -1,0 +1,16 @@
+PASS Intel HEX checksum/overlap/EOF/vectors, 5748 bytes
+LCD [E0 not blank    ] [No data changed ]
+LCD [E0 not blank    ] [No data changed ]
+LCD [E8 not blank    ] [No data changed ]
+LCD [E8 not blank    ] [No data changed ]
+LCD [EEPROM error    ] [Check AT24C02   ]
+LCD [EEPROM error    ] [Check AT24C02   ]
+LCD [Set admin PIN   ] [________ 6-8 OK ]
+LCD [Write failed    ] [Check WP / I2C  ]
+LCD [Set admin PIN   ] [________ 6-8 OK ]
+LCD [PIN set         ] [Load runtime    ]
+LCD [PIN already set ] [Load runtime    ]
+LCD [PIN already set ] [Load runtime    ]
+LCD [Undo pending    ] [Load runtime    ]
+LCD [Undo pending    ] [Load runtime    ]
+PASS offline emu8051, no hardware, no real PIN, no update on inspection
