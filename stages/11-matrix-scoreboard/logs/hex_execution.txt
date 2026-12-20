@@ -1,0 +1,6 @@
+PASS Intel HEX checksum/overlap/EOF/vectors, 645 bytes
+PASS matrix P2.4..7 -> P2.0..3, SW1 left, SW2 right, SW5..16 ignored, chords, bounce, 2 s hold
+PASS SW3 undo once on hold, SW4 clear both, undo clear, empty undo ignored
+PASS decimal carry, 8 snapshots, reset; 26252 row reads, Y7..Y0 blanking, 256..256 cycles/slot, peak SP 93
+PASS LCD E low, cabinet LEDs inactive, no P3 writes, no EEPROM transactions
+OFFLINE ONLY. Physical wiring, current and button response require inspection.

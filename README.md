@@ -1,14 +1,22 @@
-# STC89C52RC 四柜寄存系统
+# STC89C52RC 四柜寄存系统与双队计分器
 
 本仓库按开发顺序整理自本地工程快照。每个阶段对应一次归档提交和一个标签，提交时间是归档时间。各阶段可独立打开，历史说明中的现场状态以本页汇总为准。
 
-## 当前使用版本
+## 第 11 阶段 · 矩阵键盘双队计分器
+
+[按键、接线与验收](stages/11-matrix-scoreboard/README.md) · [计分器 HEX](stages/11-matrix-scoreboard/Objects/ScoreMatrix_12T.hex) · [Keil 工程](stages/11-matrix-scoreboard/ScoreMatrix51.uvproj)
+
+矩阵键盘版已通过主板实测。沿用寄存柜的 P2 接线，第一排从左到右为 SW1 左队加一、SW2 右队加一、SW3 撤销、SW4 双方清零。两组四位数码管分别显示比分。可撤销最近 8 次有效操作，包括清零。计分器只在 RAM 中保存比分，不访问 AT24C02。
+
+计分器和寄存柜分别烧录。切换前请查看各自的显示接口说明，特别是数码管限流和 H5 跳线要求。
+
+## 第 10 阶段 · 四柜寄存系统日常版
 
 [SW15 使用与验收](stages/10-back/README.md) · [Keil 5 工程](stages/10-back/locker4_sw15.uvproj) · [接线表](stages/10-back/引脚核对.md) · [板级配置](stages/10-back/src/board.h) · [校验清单](stages/10-back/SHA256SUMS.txt)
 
 | 使用场景 | 选择文件 |
 | --- | --- |
-| 现有设备日常运行 | [locker4_sw15.hex](stages/10-back/Objects/locker4_sw15.hex) |
+| 恢复寄存柜日常运行 | [locker4_sw15.hex](stages/10-back/Objects/locker4_sw15.hex) |
 | 撤回返回键功能，保留删除键 | [locker4_sw14.hex](stages/10-back/rollback/locker4_sw14.hex) |
 | 仅首次设置管理员，须确认管理区空白 | [enroll_sw15.hex](stages/10-back/SetupObj/enroll_sw15.hex)，配置后换回日常固件 |
 
@@ -40,6 +48,7 @@ STC89C52RC，11.0592 MHz，12T，LCD1602 并口，AT24C02 和四路状态 LED。
 | `stage-08-setup-check` | [管理员初始化诊断](stages/08-setup-check/README.md) | 区分已配置、存储区非空、恢复待处理与总线错误。仅供排查。 |
 | `stage-09-delete` | [SW14 删除一位](stages/09-delete/README.md) | 修正尚未提交的数字输入，保留错误计数。 |
 | `stage-10-back` | [SW15 返回上一步](stages/10-back/README.md) | 保留 SW14，支持逐级返回。STC-ISP 报告下载成功，主板验收待确认。 |
+| `stage-11-matrix-scoreboard` | [矩阵键盘双队计分器](stages/11-matrix-scoreboard/README.md) | 第一排四键控制 LED11、LED00，实机测试通过。 |
 
 ## 编译和复验
 
@@ -47,7 +56,9 @@ STC89C52RC，11.0592 MHz，12T，LCD1602 并口，AT24C02 和四路状态 LED。
 
 用 Python 3 在仓库根目录运行 `python verify.py`，可按各工程的 SHA-256 清单核验文件和 HEX 格式。重新编译或测试会更新日志，建议在副本中运行。
 
-在 PowerShell 7 中复验最新版，需要 Python 3 和 GCC。
+在 PowerShell 7 中复验计分器，需要 Python 3、py 启动器和 GCC。进入 stages/11-matrix-scoreboard 后运行 ./tests/run.ps1。
+
+在仓库根目录用以下命令复验第 10 阶段的寄存柜程序。
 
 ```powershell
 Set-Location stages/10-back

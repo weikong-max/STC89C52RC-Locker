@@ -1,0 +1,3 @@
+PASS debounce, boot hold, undo empty, clear twice and undo
+PASS 0..9999 both sides, overflow ignored, undo restores packed digits
+PASS eight-deep history, wrap, push after undo and reset
