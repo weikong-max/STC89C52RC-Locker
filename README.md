@@ -12,6 +12,7 @@
 | `stage-04-lcd-keypad` | [LCD1602 与矩阵键盘联测](stages/04-lcd-keypad/README.md) | 检查 16 键、消抖和显示，修复接线及焊点后完成测试。 |
 | `stage-05-single` | [单柜 RAM 流程](stages/05-single/README.md) | 只试 1 号柜，断电不保留，实机已反馈正常。 |
 | `stage-06-four` | [四柜存取与掉电记忆](stages/06-four/README.md) | 最小空柜、LED、四类错误计数与 180 秒锁定。实机基础流程已跑通。 |
+| `stage-07-admin` | [管理员验证与改密](stages/07-admin/README.md) | 分开首次注册和日常固件，增加指定柜改密和管理 PIN 轮换。 |
 
 ## 编译和复验
 
