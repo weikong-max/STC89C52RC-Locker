@@ -1,0 +1,7 @@
+PASS Intel HEX checksum/overlap/EOF/vectors, 424 bytes
+PASS cycle 1: 16128000 ticks, 17.500000 seconds at 11.0592 MHz / 12
+PASS cycle 2: 16128000 ticks, 17.500000 seconds at 11.0592 MHz / 12
+PASS 126008 slots, left-to-right Y7..Y0, all masks incl. blank and restart
+PASS blank before select, slot interval 256..256 machine cycles, peak SP 58
+PASS P1.0 low and P1.7..4 high after init; no P2/P3 writes
+OFFLINE ONLY: no physical display, brightness, current or STC hardware verified
