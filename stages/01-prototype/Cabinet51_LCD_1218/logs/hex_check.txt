@@ -1,0 +1,16 @@
+hex_check.c
+PASS Intel HEX: 229 records, 3114 unique bytes, high 0x0C29, checksums/EOF/reset/T0 vectors
+      300 ms [Welcome to use! ][Store / Take    ]  P1=FE
+      725 ms [Set 4-digit PIN ][Input: **** OK  ]  P1=FE
+      810 ms [Repeat PIN      ][Input:      OK  ]  P1=FE
+     1235 ms [Use locker 1    ][                ]  P1=FE
+     2535 ms [Welcome to use! ][Store / Take    ]  P1=EE
+      300 ms [Welcome to use! ][Store / Take    ]  P1=EE
+      555 ms [Locker 1 : PIN  ][Input:      OK  ]  P1=EE
+      980 ms [Wrong PIN       ][Enter PIN again ]  P1=FE
+     1405 ms [Locker 1 opened ][                ]  P1=FE
+      300 ms [Welcome to use! ][Store / Take    ]  P1=FE
+      555 ms [Operation failed][Wait 180 seconds]  P1=FE
+   179555 ms [Operation failed][Wait 001 seconds]  P1=FE
+   180555 ms [Welcome to use! ][Store / Take    ]  P1=FE
+PASS HEX execution: GPIO matrix, LCD, I2C, store+take, two resets, LED x5, 648000 T0 interrupts in 180 s, peak SP 0x49.

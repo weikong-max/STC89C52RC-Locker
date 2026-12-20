@@ -1,0 +1,25 @@
+SW01 R1C1 = 0 PASS
+SW02 R1C2 = 1 PASS
+SW03 R1C3 = 2 PASS
+SW04 R1C4 = 3 PASS
+SW05 R2C1 = 4 PASS
+SW06 R2C2 = 5 PASS
+SW07 R2C3 = 6 PASS
+SW08 R2C4 = 7 PASS
+SW09 R3C1 = 8 PASS
+SW10 R3C2 = 9 PASS
+SW11 R3C3 = STORE PASS
+SW12 R3C4 = TAKE PASS
+SW13 R4C1 = OK PASS
+SW14 R4C2 = disabled PASS
+SW15 R4C3 = disabled PASS
+SW16 R4C4 = disabled PASS
+PASS debounce, hold, bounce, rollover, chord suppression, PIN masking
+PASS leading zeros, 0000, full, TAKE while full, lowest free of 2 holes, 5 fast pulses, slow/off, simulated restart and PIN recovery
+PASS 3 failed store rounds (first/second length and mismatch), 35999 locked, 36000 idle, held key suppressed
+PASS 3 bad numbers (empty, extra digit, range), 180 s and exact resume
+PASS separate number/PIN counters, stay on selected slot, 3 bad PINs including length, 180 s and exact resume
+PASS empty TAKE x3 including rapid taps and expiry of notice, 180 s and exact resume
+PASS full standby after freeze, valid entry breaks error runs, retries stay on slot 4
+PASS unknown format, NACK, busy timeout, CRC damage, read-back failure, no boot writes and bounded addresses
+PASS 182084 checks. Native C logic + RAM EEPROM, not physical hardware.

@@ -1,0 +1,35 @@
+PASS Intel HEX checksum/overlap/EOF/vectors, 2705 bytes
+LCD [Welcome to use! ] [STORE or TAKE   ]
+LCD [Welcome to use! ] [STORE or TAKE   ]
+LCD [Operation failed] [Try again later ]
+LCD [Operation failed] [Try again later ]
+LCD [Welcome to use! ] [STORE or TAKE   ]
+PASS empty TAKE lockout + held key: 179.999731 s between LCD redraws at 921600 machine cycles/s
+LCD [Operation failed] [Try again later ]
+LCD [Operation failed] [Try again later ]
+LCD [Welcome to use! ] [STORE or TAKE   ]
+PASS store rounds lockout + held key: 179.999689 s between LCD redraws at 921600 machine cycles/s
+LCD [Use locker 1    ] [Door open       ]
+LCD [Operation failed] [Try again later ]
+LCD [Operation failed] [Try again later ]
+LCD [Welcome to use! ] [STORE or TAKE   ]
+PASS PIN lockout + held key: 179.999711 s between LCD redraws at 921600 machine cycles/s
+LCD [Use locker 2    ] [Door open       ]
+LCD [Use locker 3    ] [Door open       ]
+LCD [Use locker 4    ] [Door open       ]
+LCD [All lockers full] [Press TAKE      ]
+LCD [All lockers full] [Press TAKE      ]
+LCD [All lockers full] [Press TAKE      ]
+LCD [Locker 1 PIN    ] [____ + OK       ]
+LCD [Incorrect PIN   ] [Try again       ]
+LCD [Locker 1 PIN    ] [**** + OK       ]
+LCD [Take from 1     ] [Door open       ]
+LCD [Welcome to use! ] [STORE or TAKE   ]
+LCD [Use locker 1    ] [Door open       ]
+LCD [All lockers full] [Press TAKE      ]
+PASS P2 keys 0..9/STORE/TAKE/OK/disabled, 8-bit LCD, AT24 page writes and reboot, LED edges, full and reuse
+LCD [Operation failed] [Try again later ]
+LCD [Operation failed] [Try again later ]
+LCD [All lockers full] [Press TAKE      ]
+PASS locker number lockout + held key: 179.999711 s between LCD redraws at 921600 machine cycles/s
+PASS emu8051, peak SP 0x44. No hardware connected.

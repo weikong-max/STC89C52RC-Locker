@@ -1,0 +1,26 @@
+host.c
+cabinet.c
+storage.c
+matrix.c
+Generating Code...
+SW01 R1 C1 -> 0
+SW02 R1 C2 -> 1
+SW03 R1 C3 -> 2
+SW04 R1 C4 -> 3
+SW05 R2 C1 -> 4
+SW06 R2 C2 -> 5
+SW07 R2 C3 -> 6
+SW08 R2 C4 -> 7
+SW09 R3 C1 -> 8
+SW10 R3 C2 -> 9
+SW11 R3 C3 -> Store
+SW12 R3 C4 -> Take
+SW13 R4 C1 -> OK
+SW14 R4 C2 -> ignored
+SW15 R4 C3 -> ignored
+SW16 R4 C4 -> ignored
+PASS 16 positions, ignored keys, bounce, hold, chord, masked 0012
+PASS fill 1..4, full inhibits Store, Take, minimum free 2 of 2/4, reboot + original PIN, scrub
+PASS four independent lock causes, full/normal return, 5 x 36000 ticks, held through expiry
+PASS NACK, timeout, write-protect, CRC, foreign data, commit boundaries, counter rollover, 0x00..BF untouched
+ALL PASS: 4532 LCD 16x2 frames, 5 freezes; simulated I/O only.
