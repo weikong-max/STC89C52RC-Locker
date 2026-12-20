@@ -1,0 +1,23 @@
+PASS Intel HEX checksum/overlap/EOF/vectors, 714 bytes
+PASS boot KEY TEST / PRESS A KEY, 8-bit init, four row strobes
+PASS SW01 [0               ][COUNT 00001     ]
+PASS SW02 [1               ][COUNT 00002     ]
+PASS SW03 [2               ][COUNT 00003     ]
+PASS SW04 [3               ][COUNT 00004     ]
+PASS SW05 [4               ][COUNT 00005     ]
+PASS SW06 [5               ][COUNT 00006     ]
+PASS SW07 [6               ][COUNT 00007     ]
+PASS SW08 [7               ][COUNT 00008     ]
+PASS SW09 [8               ][COUNT 00009     ]
+PASS SW10 [9               ][COUNT 00010     ]
+PASS SW11 [STORE           ][COUNT 00011     ]
+PASS SW12 [TAKE            ][COUNT 00012     ]
+PASS SW13 [OK              ][COUNT 00013     ]
+PASS SW14 [UNUSED 1        ][COUNT 00013     ]
+PASS SW15 [UNUSED 2        ][COUNT 00013     ]
+PASS SW16 [UNUSED 3        ][COUNT 00013     ]
+PASS 3s hold, release bounce, held-key swap, re-press, no stale chars, short press, chords
+PASS count carry to 00101
+PASS boot KEY TEST / PRESS A KEY, 8-bit init, four row strobes
+PASS restart count, 16x2 writes only, P3.6/7 unchanged, LED pins inactive, peak SP 29
+OFFLINE ONLY. LCD visibility, switches, wiring and contacts require board testing.
