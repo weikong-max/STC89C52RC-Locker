@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | `stage-01-prototype` | [初版与条件版](stages/01-prototype/README.md) | 两份早期接线和存储方案，保留供追溯。不可直接用于现有柜位。 |
 | `stage-02-seg8` | [数码管自检](stages/02-seg8/README.md) | 独立检查段选和位选，实机已反馈正常。 |
+| `stage-03-led4` | [四路 LED 自检](stages/03-led4/README.md) | 逐灯验证，实机已通过。 |
 
 ## 编译和复验
 

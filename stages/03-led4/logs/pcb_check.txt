@@ -1,0 +1,6 @@
+PASS VCC -> R5 (220 ohm) -> LED3.1 / LED3.2 -> P17, SK1.8, H1.13
+PASS VCC -> R4 (220 ohm) -> LED2.1 / LED2.2 -> P16, SK1.7, H1.14
+PASS VCC -> R3 (220 ohm) -> LED1.1 / LED1.2 -> P15, SK1.6, H1.15
+PASS VCC -> R2 (220 ohm) -> LED0.1 / LED0.2 -> P14, SK1.5, H1.16
+PASS H5.1=VCC, H5.2=U2 /OE, H5.3=GND; X1=11.0592MHz
+WARNING LED symbol pin 1=K, pin 2=A conflicts with required anode to resistor. Verify actual LEDs and fitted resistors before use.

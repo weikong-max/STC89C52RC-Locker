@@ -1,0 +1,6 @@
+PASS Intel HEX checksum/overlap/EOF/vectors, 211 bytes
+PASS cycle 1 = 10.000000 seconds (11.0592MHz / 12)
+PASS cycle 2 = 10.000000 seconds (11.0592MHz / 12)
+PASS 72001 slots, P1.7 -> P1.4, gap, 5 fast then 3 slow, gap, wrap
+PASS <=1 low LED pin, P0 blank, P1.0 low, no P2/P3 writes, peak SP 26
+OFFLINE ONLY: check hardware polarity and series current before bench test
