@@ -10,6 +10,7 @@
 | `stage-02-seg8` | [数码管自检](stages/02-seg8/README.md) | 独立检查段选和位选，实机已反馈正常。 |
 | `stage-03-led4` | [四路 LED 自检](stages/03-led4/README.md) | 逐灯验证，实机已通过。 |
 | `stage-04-lcd-keypad` | [LCD1602 与矩阵键盘联测](stages/04-lcd-keypad/README.md) | 检查 16 键、消抖和显示，修复接线及焊点后完成测试。 |
+| `stage-05-single` | [单柜 RAM 流程](stages/05-single/README.md) | 只试 1 号柜，断电不保留，实机已反馈正常。 |
 
 ## 编译和复验
 

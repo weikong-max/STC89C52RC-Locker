@@ -1,0 +1,34 @@
+PASS Intel HEX checksum/overlap/EOF/vectors, 1322 bytes
+S=STORE T=TAKE #=OK. Tests run through P2 switches and LCD pins.
+PASS S0123             [New PIN         ] [PIN  ****   OK  ]
+PASS #                 [Repeat PIN      ] [PIN  ____   OK  ]
+PASS 0123#             [Locker 1 stored ] [Press TAKE      ]
+PASS LED0 five flashes then slow, 500 ms half-period
+PASS S                 [Locker 1 full   ] [Press TAKE      ]
+PASS T1#               [Locker 1 PIN    ] [PIN  ____   OK  ]
+PASS 0124#             [Wrong PIN       ] [PIN  ____   OK  ]
+PASS 0123#             [Locker 1 taken  ] [Press STORE     ]
+PASS LED0 five flashes then continuously off
+PASS T                 [Locker 1 empty  ] [Press STORE     ]
+PASS S4567#4567#       [Locker 1 stored ] [Press TAKE      ]
+PASS T1#0123#          [Wrong PIN       ] [PIN  ____   OK  ]
+PASS 4567#             [Locker 1 taken  ] [Press STORE     ]
+PASS reuse with a different PIN. Original 0123 cannot open the new record.
+PASS hold, bounce, overlapping keys, short glitch, inactive keys
+PASS 12#               [Need 4 digits   ] [PIN  ____   OK  ]
+PASS 01234#            [Need 4 digits   ] [PIN  ____   OK  ]
+PASS 0123#012#         [Need 4 digits   ] [PIN  ____   OK  ]
+PASS 0123#01234#       [Need 4 digits   ] [PIN  ____   OK  ]
+PASS 0123#0124#        [PIN mismatch    ] [PIN  ____   OK  ]
+PASS 0000#             [Repeat PIN      ] [PIN  ____   OK  ]
+PASS 0000#             [Locker 1 stored ] [Press TAKE      ]
+PASS T2#               [Only locker 1   ] [ID   _      OK  ]
+PASS 01#               [Only locker 1   ] [ID   _      OK  ]
+PASS #                 [Only locker 1   ] [ID   _      OK  ]
+PASS 000#              [Need 4 digits   ] [PIN  ____   OK  ]
+PASS 00000#            [Need 4 digits   ] [PIN  ____   OK  ]
+PASS 0000#             [Locker 1 taken  ] [Press STORE     ]
+PASS no lockout on repeated errors, PIN length, new round, leading zeros
+PASS T                 [Locker 1 empty  ] [Press STORE     ]
+PASS RAM reset, rapid back-to-back transactions, other LED pins idle, P3.6/7 high, SP peak 48
+OFFLINE ONLY - physical SW11 continuity and board behavior are not verified.
