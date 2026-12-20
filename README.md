@@ -14,6 +14,7 @@
 | `stage-06-four` | [四柜存取与掉电记忆](stages/06-four/README.md) | 最小空柜、LED、四类错误计数与 180 秒锁定。实机基础流程已跑通。 |
 | `stage-07-admin` | [管理员验证与改密](stages/07-admin/README.md) | 分开首次注册和日常固件，增加指定柜改密和管理 PIN 轮换。 |
 | `stage-08-setup-check` | [管理员初始化诊断](stages/08-setup-check/README.md) | 区分已配置、存储区非空、恢复待处理与总线错误。仅供排查。 |
+| `stage-09-delete` | [SW14 删除一位](stages/09-delete/README.md) | 修正尚未提交的数字输入，保留错误计数。 |
 
 ## 编译和复验
 
