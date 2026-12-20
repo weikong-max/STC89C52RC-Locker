@@ -1,0 +1,8 @@
+PASS source SHA256 电子密码锁_2026-12-01_22-51-37 (3).eprj2
+PASS source SHA256 矩阵键盘_2026-12-08_19-55-14.eprj2
+PASS export digests
+PASS main U1 LCD1602 control, data, power, R8, RN1, H5 and SK1.21..28 -> H2.20..13
+PASS LED0..3 on P1.4..7, R2..5 to VCC. Check polarity and series limiting in hardware.
+PASS AT24C02 CN1.5 SDA=P3.7 / CN1.6 SCL=P3.6, 10k pullups, A0..2 and WP=GND, VCC/GND
+PASS keypad H1.9..6=ROW1..4 H1.5..2=COL1..4 H1.1=VCC H1.10=NC, all 16 switches
+These exports cannot establish physical cross-board continuity.
